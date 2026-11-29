@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# .NET / F#
+bin/
+obj/
+
+# SQLite & H2 runtime databases
+*.db
+*.mv.db
+*.trace.db
+
+# Clojure
+.cpcache/
+
+# Kotlin / JVM build outputs
+*.jar
+*.class
