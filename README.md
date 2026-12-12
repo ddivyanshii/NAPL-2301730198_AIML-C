@@ -28,6 +28,7 @@ Divyanshi · Roll No. `2301730198` · Semester VII (B.Tech CSE — AIML) · Sect
 |---|---|---|
 | Lab 6 — Exp 9 | [`lab6/exp9/`](lab6/exp9/) | Subject marks, percentage, and division classifier using pattern matching |
 | Lab 6 — Exp 10 | [`lab6/exp10/`](lab6/exp10/) | Tail-recursive prime number checker |
+| Lab 6 — Exp 11 | [`lab6/exp11/`](lab6/exp11/) | String reversal & palindrome check, conditional string transformation, and regex email validation |
 | Lab 7 — Exp 12 | [`lab7/exp12/`](lab7/exp12/) | Concurrent asynchronous workflows (`async { ... }` and `Async.Parallel`) |
 | Lab 7 — Exp 13 | [`lab7/exp13/`](lab7/exp13/) | Higher-order list functions (`List.map`, `List.filter`, `List.fold`) |
 | Lab 8 — Exp 14 | [`lab8/exp14/`](lab8/exp14/) | Object-oriented F#: abstract classes, inheritance, and polymorphism |
